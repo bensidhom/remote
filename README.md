@@ -283,3 +283,11 @@ lives under that single data directory.
   referrers (or supply your own key via `VITE_ARCGIS_API_KEY`).
 - **Secrets:** `backend/.env` is gitignored. Never commit real API keys; prefer
   real environment variables in production.
+
+---
+
+## License
+
+BridgeGuard's original source code is licensed under the
+[Apache License, Version 2.0](LICENSE).
+Third-party components and assets are governed by their respective licenses.
